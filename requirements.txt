@@ -1,0 +1,10 @@
+fastapi 
+sqlalchemy 
+aiomysql 
+uvicorn 
+pydantic
+jinja2 
+python-multipart 
+ldap3 
+fastapi-login
+mysql-connector-python

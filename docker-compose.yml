@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  kea-app:
+    image: kea-app
+    build: .
+    container_name: kea-app-container
+    volumes:
+      - ./app:/kea/app
+      - ./cert:/kea/cert
+      - ./config:/config
+    ports:
+      - "443:443"
+    restart: always
